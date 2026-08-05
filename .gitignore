@@ -1,0 +1,17 @@
+# 凭证
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# 虚拟环境
+.venv/
+venv/
+
+# 运行产物（文章存档 + 长期记忆）
+output/

@@ -1,0 +1,20 @@
+[project]
+name = "inkforge"
+version = "0.1.0"
+description = "InkForge —— 多 Agent 协作写作工作室（学习 Agent 核心能力：工具调用 / ReAct 循环 / 多 Agent 协作 / 记忆）"
+requires-python = ">=3.10"
+dependencies = [
+    "openai>=1.0",
+    "rich>=13.0",
+    "click>=8.0",
+]
+
+[project.scripts]
+inkforge = "inkforge.cli:main"
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["inkforge*"]
